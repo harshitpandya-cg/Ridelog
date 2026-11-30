@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Rydex",
+    "slug": "rydex",
+    "scheme": "rydex",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#050811",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "splash": {
+        "backgroundColor": "#050811",
+        "resizeMode": "contain"
+      }
+    },
+    "android": {
+      "splash": {
+        "backgroundColor": "#050811",
+        "resizeMode": "contain"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-notifications",
+      "expo-sqlite",
+      "expo-secure-store"
+    ]
+  }
+}
