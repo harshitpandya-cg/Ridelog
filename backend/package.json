@@ -1,0 +1,19 @@
+{
+  "name": "vehicle-tracker-backend",
+  "version": "1.0.0",
+  "description": "Backend API and SQLite storage for Vehicle Maintenance Tracker",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "init-db": "node scripts/init-db.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.3"
+  }
+}
