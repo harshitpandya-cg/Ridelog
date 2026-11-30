@@ -20,6 +20,16 @@ export function createApp() {
   app.use(cors());
   app.use(express.json());
 
+  // Root endpoint returning service status and API entry paths
+  app.get('/', (_req, res) => {
+    res.json({
+      ok: true,
+      service: 'rydex-backend',
+      health: '/api/health',
+      endpoints: ['/api/auth', '/api/vehicles', '/api/expenses', '/api/reminders'],
+    });
+  });
+
   // Health check endpoint to verify backend connectivity from mobile devices
   app.get('/api/health', (_req, res) => {
     res.json({ ok: true, service: 'rydex-backend' });
